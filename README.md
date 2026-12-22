@@ -8,15 +8,15 @@
   <a href="#contact"><img src="./assets/nav-contact.svg" width="30%" alt="contact"></a>
 </p>
 
-## about me
+## ── .✦  about me  ✦.⭑.ᐟ
 
 Hi, I'm Valerie Truong! I'm a Senior Computer Science student at California Polytechnic State University, San Luis Obispo, with a strong interest in building immersive experiences.
 
-I'm passionate about developing interactive systems in virtual and mixed reality. I enjoy designing and building systems that feel intuitive, responsive, and engaging for users—because great design should look good and feel good :)
+I'm passionate about developing interactive systems in virtual and mixed reality. I enjoy designing and building systems that feel intuitive, responsive, and engaging for usersâ€”because great design should look good and feel good :)
 
-**languages**
+**programming languages**
 
-<p align=�center�>
+<p align=”center”>
   <img src="./assets/lang-csharp.svg" height="30" alt="C#">
   <img src="./assets/lang-c.svg" height="30" alt="C">
   <img src="./assets/lang-javascript.svg" height="30" alt="JavaScript">
@@ -24,9 +24,9 @@ I'm passionate about developing interactive systems in virtual and mixed reality
   <img src="./assets/lang-sql.svg" height="30" alt="SQL">
 </p>
 
-**tools and frameworks**
+**tools & frameworks**
 
-<p align=�center�>
+<p align=”center”>
   <img src="./assets/tech-unity.svg" height="30" alt="Unity">
   <img src="./assets/tech-meta-quest.svg" height="30" alt="Meta Quest">
   <img src="./assets/tech-openxr.svg" height="30" alt="OpenXR">
@@ -36,15 +36,15 @@ I'm passionate about developing interactive systems in virtual and mixed reality
   <img src="./assets/tech-github.svg" height="30" alt="GitHub">
 </p>
 
-**design**
+**design tools**
 
-<p align=�center�>
+<p align=”center”>
   <img src="./assets/design-figma.svg" height="30" alt="Figma">
   <img src="./assets/design-illustrator.svg" height="30" alt="Illustrator">
   <img src="./assets/design-photoshop.svg" height="30" alt="Photoshop">
 </p>
 
-## projects
+## ── .✦  projects  ✦.⭑.ᐟ
 
 <p><img src="./assets/project-aerospace-vr.svg" width="100%" alt="aerospace vr: an immersive space station repair simulation"></p>
 
@@ -134,7 +134,7 @@ A redesign of the EcoSLO website, planned together with the project owner.
 
 <br>
 
-## contact
+## ── .✦  contact info  ✦.⭑.ᐟ
 
 <p><img src="./assets/footer.svg" width="100%" alt="thanks for visiting!"></p>
 <h3 align="center">let's create something together!</h3>
